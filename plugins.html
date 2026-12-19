@@ -77,10 +77,12 @@
       <img class="frame" src="img/mbc.webp" width="601" height="425" alt="3-band dynamic compressor plug-in interface" loading="lazy">
       <div>
         <h3>3-band dynamic compressor</h3>
+        <p class="muted">Solo project &middot; C++ and JUCE &middot; Sep 2022 &ndash; Sep 2023</p>
+        <p>I did both the audio and the UI programming. I wrote my own Linkwitz-Riley and Butterworth filter classes in C++ and a band-splitting algorithm, so each band can be compressed on its own.</p>
         <ul class="ticks">
           <li>Compression on three bands with variable crossover frequencies</li>
           <li>Low-pass and high-pass filters</li>
-          <li>Real-time spectrogram with EQ curves</li>
+          <li>FFT analyzer that graphs the spectrum before and after compression, with the filter and compression curves drawn over it in real time</li>
           <li>Preset manager</li>
         </ul>
       </div>
